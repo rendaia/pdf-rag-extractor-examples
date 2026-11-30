@@ -1,0 +1,25 @@
+$ python quickstart.py
+
+https://www.irs.gov/pub/irs-pdf/p15.pdf — 59 pages, processed [39]
+
+Table on page 39:
+| Calendar year | Wage base limit (each employee) | Tax rate on taxable wages and tips |
+| --- | --- | --- |
+| 2025—social security | $176,100 | 12.4% |
+| 2025—Medicare | All wages | 2.9% |
+| 2024—social security | $168,600 | 12.4% |
+| 2024—Medicare | All wages | 2.9% |
+| 2023—social security | $160,200 | 12.4%\* |
+| 2023—Medicare | All wages | 2.9% |
+| \* Qualified sick leave wages and qualified family leave wages for leave taken after March 31, 2020, and before April 1, 2021, aren’t subject to the employer share of social security tax; therefore, the tax rate on these wages is 6.2% (0.062). |  |  |
+
+7 chunks; first one (page 39, ~300 tokens):
+## Page 39 of 59 Fileid: … ication-15/2026/a/xml/cycle09/source
+
+## 12:33 - 15-Dec-2025
+
+The type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.
+
+Schedule R (Form 943). Under certain circumstances, the IRS may waive the electronic filing requirement. To request a waiver, the CPEO must file a written request using the IRS Online Regi
+
+Run charges: {"pdf-processed": 0, "pdf-page-processed": 0}

@@ -1,0 +1,12 @@
+$ python rag_with_citations.py What is the maximum failure-to-file penalty?
+
+Q: What is the maximum failure-to-file penalty?
+
+[https://www.irs.gov/pub/irs-pdf/p15.pdf — page 39] unpaid tax due with that return. The maximum penalty is generally 25% of the tax due. Also, for each whole or part month the tax is paid late, there is a failure-to-pay (FTP) penalty of 0.5% per month of the amount of tax. For individual filers only, the FTP penalty is reduced from 0.5% per month to 0.25% per month if an installment agreement is in…
+
+[https://www.irs.gov/pub/irs-pdf/p15.pdf — page 39] Schedule R (Form 943). Under certain circumstances, the IRS may waive the electronic filing requirement. To request a waiver, the CPEO must file a written request using the IRS Online Registration System for Professional Employer Organizations at least 45 days before the due date of the return for which the CPEO is unable to electronically file. Fo…
+
+[https://www.irs.gov/pub/irs-pdf/p15.pdf — page 36] if any failure to make a proper and timely deposit was due to reasonable cause and not to willful neglect. If you receive a penalty notice, you can provide an explanation of why you believe reasonable cause exists.
+
+If you timely filed your employment tax return, the IRS may also waive deposit penalties if you inadvertently failed to deposit and it…
+

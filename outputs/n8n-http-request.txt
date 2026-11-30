@@ -1,0 +1,169 @@
+$ n8n import:workflow && n8n execute --id=httprequest00000
+
+{
+ "label": "http-request",
+ "importExit": 0,
+ "executeExit": 0,
+ "nodes": {
+  "Manual Trigger": {
+   "status": "success",
+   "items": 1
+  },
+  "PDF to process": {
+   "status": "success",
+   "items": 1
+  },
+  "Extract PDF (Apify)": {
+   "status": "success",
+   "items": 1
+  },
+  "Only successful documents": {
+   "status": "success",
+   "items": 1
+  },
+  "One item per chunk": {
+   "status": "success",
+   "items": 7
+  },
+  "Chunk for vector store": {
+   "status": "success",
+   "items": 7
+  }
+ },
+ "lastNodeFirstItem": {
+  "text": "## Page 39 of 59 Fileid: … ication-15/2026/a/xml/cycle09/source\n\n## 12:33 - 15-Dec-2025\n\nThe type and rule above prints on all proofs including departmental reproduction proofs. MUST be removed before printing.\n\nSchedule R (Form 943). Under certain circumstances, the IRS may waive the electronic filing requirement. To request a waiver, the CPEO must file a written request using the IRS Online Registration System for Professional Employer Organizations at least 45 days before the due date of the return for which the CPEO is unable to electronically file. For more information on filing a waiver request electronically, go to IRS.gov/CPEO. Also see Revenue Procedure 2023-18.\n\nPenalties. For each whole or part month a return isn’t filed when required, there is a failure-to-file (FTF) penalty of 5% of the unpaid tax due with that return. The maximum penalty is generally 25% of the tax due. Also, for each whole or part month the tax is paid late, there is a failure-to-pay",
+  "source": "https://www.irs.gov/pub/irs-pdf/p15.pdf",
+  "page": 39,
+  "tokens": 300
+ },
+ "firstItemKeys": {
+  "Manual Trigger": [],
+  "PDF to process": [
+   "pageRange",
+   "pdfUrl"
+  ],
+  "Extract PDF (Apify)": [
+   "chunks",
+   "fileSizeBytes",
+   "inputIndex",
+   "isLikelyScanned",
+   "likelyScannedPages",
+   "markdown",
+   "metadata",
+   "pageCount",
+   "processedPages",
+   "processingTimeMs",
+   "status",
+   "tables"
+  ],
+  "Only successful documents": [
+   "chunks",
+   "fileSizeBytes",
+   "inputIndex",
+   "isLikelyScanned",
+   "likelyScannedPages",
+   "markdown",
+   "metadata",
+   "pageCount",
+   "processedPages",
+   "processingTimeMs",
+   "status",
+   "tables"
+  ],
+  "One item per chunk": [
+   "chunks",
+   "url"
+  ],
+  "Chunk for vector store": [
+   "page",
+   "source",
+   "text",
+   "tokens"
+  ]
+ },
+ "error": null
+}
+
+--- raw log (tail) ---
+filing.\n\n• Don’t",
+                      "source": "https://www.irs.gov/pub/irs-pdf/p15.pdf",
+                      "page": 39,
+                      "tokens": 300
+                    },
+                    "pairedItem": {
+                      "item": 2
+                    }
+                  },
+                  {
+                    "json": {
+                      "text": "making adjustments to previously filed returns, see section 13.\n\nReminders about filing.\n\n• Don’t report more than 1 calendar quarter on a Form\n\n941.\n\n• If you need Form 941, Form 943, Form 944, or Form\n\n945, go to IRS.gov/Forms. Also see Ordering Em-\n\nployer Tax Forms, Instructions, and Publications, earlier.\n\n• Enter your name and EIN on Form 941, Form 943,\n\nForm 944, or Form 945. Be sure they’re exactly as they appeared on earlier returns.\n\nPublication 15 (2026)\n\n• See the Instructions for Form 941, Instructions for\n\nForm 943, Instructions for Form 944, or Instructions for Form 945 for information on preparing the form.\n\nFinal return. If you go out of business, you must file a final return for the last quarter (last year for Form 943, Form 944, or Form 945) in which wages (nonpayroll payments for Form 945) are paid. If you continue to pay wages or other compensation for periods following termination of your business, you must file returns for those periods. See the Instructions for Form 941, Instructions for Form 943, Instructions for Form",
+                      "source": "https://www.irs.gov/pub/irs-pdf/p15.pdf",
+                      "page": 39,
+                      "tokens": 300
+                    },
+                    "pairedItem": {
+                      "item": 3
+                    }
+                  },
+                  {
+                    "json": {
+                      "text": "file returns for those periods. See the Instructions for Form 941, Instructions for Form 943, Instructions for Form 944, or Instructions for Form 945 for details on how to file a final return.\n\nIf you’re required to file a final return, you’re also required to furnish Forms W-2 to your employees and file Forms W-2 and W-3 with the SSA by the due date of your final return. Don’t send an original or copy of your Form 941, Form 943, or Form 944 to the SSA. See the General Instructions for Forms W-2 and W-3 for more information. Employers in Puerto Rico, see the General Instructions for Forms W-3 (PR) and W-3C (PR).\n\nFiling late returns for previous years. Get a copy of Form 941, Form 943, Form 944, or Form 945 (and separate instructions) with a revision date showing the year, and, if applicable, quarter for which your delinquent return is being filed. Prior year and/or quarterly Form 941, Form 943, Form 944, and Form 945 are available, respectively, at\n\nIRS.gov/Form941,",
+                      "source": "https://www.irs.gov/pub/irs-pdf/p15.pdf",
+                      "page": 39,
+                      "tokens": 296
+                    },
+                    "pairedItem": {
+                      "item": 4
+                    }
+                  },
+                  {
+                    "json": {
+                      "text": "quarterly Form 941, Form 943, Form 944, and Form 945 are available, respectively, at\n\nIRS.gov/Form941,\n\nIRS.gov/Form943,\n\nIRS.gov/\n\nForm944, and IRS.gov/Form945 (select the link for “All form revisions” under “Other items you may find useful”). Also, see Ordering Employer Tax Forms, Instructions, and Publications, earlier. Contact the IRS at 800-829-4933 if you have any questions about filing late returns.\n\nTable 3. Social Security and Medicare Tax Rates (for 3 Prior Years)\n\n| Calendar year | Wage base limit (each employee) | Tax rate on taxable wages and tips |\n| --- | --- | --- |\n| 2025—social security | $176,100 | 12.4% |\n| 2025—Medicare | All wages | 2.9% |\n| 2024—social security | $168,600 | 12.4% |\n| 2024—Medicare | All wages | 2.9% |\n| 2023—social security | $160,200 | 12.4%\\* |\n| 2023—Medicare | All wages | 2.9% |\n| \\* Qualified sick leave",
+                      "source": "https://www.irs.gov/pub/irs-pdf/p15.pdf",
+                      "page": 39,
+                      "tokens": 299
+                    },
+                    "pairedItem": {
+                      "item": 5
+                    }
+                  },
+                  {
+                    "json": {
+                      "text": "12.4%\\* |\n| 2023—Medicare | All wages | 2.9% |\n| \\* Qualified sick leave wages and qualified family leave wages for leave taken after March 31, 2020, and before April 1, 2021, aren’t subject to the employer share of social security tax; therefore, the tax rate on these wages is 6.2% (0.062). |  |  |\n\nReconciling Forms W-2 and W-3 with Forms 941, Form 943, or Form 944. When there are discrepancies between Forms 941, Form 943, or Form 944 filed with the IRS and Forms W-2 and W-3 filed with the SSA, the IRS or the SSA may contact you to resolve the discrepancies.\n\nTake the following steps to help reduce discrepancies.\n\n39",
+                      "source": "https://www.irs.gov/pub/irs-pdf/p15.pdf",
+                      "page": 39,
+                      "tokens": 209
+                    },
+                    "pairedItem": {
+                      "item": 6
+                    }
+                  }
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "lastNodeExecuted": "Chunk for vector store"
+    },
+    "executionData": {
+      "contextData": {},
+      "nodeExecutionStack": [],
+      "metadata": {},
+      "waitingExecution": {},
+      "waitingExecutionSource": {},
+      "runtimeData": {
+        "version": 1,
+        "establishedAt": 1795744854551,
+        "source": "cli"
+      }
+    }
+  },
+  "mode": "cli",
+  "startedAt": "2026-11-27T02:00:54.547Z",
+  "stoppedAt": "2026-11-27T02:00:59.010Z",
+  "status": "success",
+  "finished": true
+}
+
+Ignoring N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS as it is not supported on Windows.

@@ -1,0 +1,8 @@
+$ python mcp_call.py
+
+Tools: ['get-dataset-items', 'rendaia--pdf-markdown-tables-rag-extractor', 'get-actor-run', 'get-key-value-store-record', 'abort-actor-run']
+Run: SUCCEEDED dataset: 7M0AqfXUu5ivDpDS9
+ok https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf 
+<!-- page: 1 -->
+
+Dummy PDF file

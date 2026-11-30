@@ -1,0 +1,1 @@
+{ "name": "pdf-rag-extractor-examples", "private": true, "type": "module", "dependencies": { "apify-client": "^2.0.0" } }
