@@ -1,6 +1,6 @@
-# RendaIA EvidentPage — PDF extraction with source-page citations
+# EvidentPage PDF — PDF extraction with source-page citations
 
-Build an n8n or Python workflow that can point someone to the source page of a retrieved passage. **RendaIA EvidentPage** is the commercial name for the Apify Actor **[PDF to Markdown, Tables & RAG Chunks Extractor](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=github&utm_medium=readme&utm_campaign=examples)**. Send public URLs for text-based PDFs and get back:
+Build an n8n or Python workflow that can point someone to the source page of a retrieved passage. Run **[EvidentPage PDF on Apify](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=github&utm_medium=readme&utm_campaign=examples)** with public URLs for text-based PDFs and get back:
 
 - clean **Markdown**;
 - **tables** as JSON with their page number;

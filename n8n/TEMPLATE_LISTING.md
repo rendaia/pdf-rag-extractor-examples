@@ -11,7 +11,7 @@ Turn any public PDF URL into chunks ready for a vector store. Each chunk carries
 How it works:
 
 1. **PDF to process** sets the PDF URL and an optional page range, for example `39` or `1-20`.
-2. **Extract PDF (Apify)** runs the *PDF to Markdown, Tables & RAG Chunks Extractor* Actor with the official Apify node and returns Markdown, tables and chunks.
+2. **Extract PDF (Apify)** runs the *EvidentPage PDF* Actor with the official Apify node and returns Markdown, tables and chunks.
 3. **Only successful documents** drops failed or scanned files. Those are never charged.
 4. **One item per chunk** and **Chunk for vector store** output `{ text, source, page, tokens }`.
 
