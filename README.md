@@ -1,10 +1,14 @@
-# PDF to Markdown, Tables & RAG Chunks: integration examples
+# RendaIA EvidentPage — PDF extraction with source-page citations
 
-Working examples for the Apify Actor **[PDF to Markdown, Tables & RAG Chunks Extractor](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=github&utm_medium=readme&utm_campaign=examples)**. Send public PDF URLs and get back:
+Build an n8n or Python workflow that can point someone to the source page of a retrieved passage. **RendaIA EvidentPage** is the commercial name for the Apify Actor **[PDF to Markdown, Tables & RAG Chunks Extractor](https://apify.com/rendaia/pdf-markdown-tables-rag-extractor?utm_source=github&utm_medium=readme&utm_campaign=examples)**. Send public URLs for text-based PDFs and get back:
 
 - clean **Markdown**;
 - **tables** as JSON with their page number;
 - **chunks** tagged with their source page, ready for RAG.
+
+Start with the [actual page-citation output](outputs/python-rag-with-citations.txt), then [import the n8n workflow](n8n/) or [run the Python example](python/rag_with_citations.py). The n8n examples emit one item per chunk with `text`, `source` and `page`. Keep those fields together when you index the chunk so the reader can verify the source.
+
+Use it for digital reports and documents when the original page matters. If your input is an image-only scan, choose an OCR workflow first. For borderless tables, verify the output or choose an extractor designed for that layout.
 
 This repository contains client examples only. The Actor runs on Apify.
 
